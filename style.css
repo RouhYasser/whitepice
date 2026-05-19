@@ -1,0 +1,154 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body {
+  background:#043873;
+  color:white;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+}
+
+nav ul {
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  transition:.3s;
+}
+
+nav a:hover {
+  color:#FFE492;
+}
+
+.btn {
+  background:#FFE492;
+  border:none;
+  padding:12px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.hero {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:100px 80px;
+}
+
+.text h2 {
+  font-size:52px;
+  margin-bottom:20px;
+}
+
+.text p {
+  margin-bottom:25px;
+}
+
+.text button {
+  background:#4F9CF9;
+  border:none;
+  padding:15px 30px;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.image-box img {
+  border-radius:15px;
+}
+
+.features {
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  padding:60px;
+}
+
+.card {
+  background:white;
+  color:#043873;
+  padding:40px;
+  border-radius:15px;
+  width:250px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover {
+  transform:translateY(-10px);
+  background:#FFE492;
+}
+.work,.extension{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px 80px;
+background:white;
+color:#043873;
+}
+
+.extension{
+background:#043873;
+color:white;
+}
+
+.pricing{
+padding:100px;
+text-align:center;
+background:white;
+color:#043873;
+}
+
+.plans{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.plan{
+background:#f5f5f5;
+padding:40px;
+border-radius:15px;
+width:250px;
+transition:.3s;
+}
+
+.plan.active{
+background:#4F9CF9;
+color:white;
+transform:scale(1.05);
+}
+
+.plan:hover{
+transform:translateY(-10px);
+}
+
+footer{
+text-align:center;
+padding:80px;
+background:#043873;
+}
+
+footer button{
+background:#4F9CF9;
+border:none;
+padding:15px 30px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+margin-top:20px;
+}
